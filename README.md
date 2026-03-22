@@ -221,4 +221,4 @@ cp /config/.codex/auth.json /home/user/auth_backup.json
 ---
 
 ## License
-MIT
+Apache License 2.0
